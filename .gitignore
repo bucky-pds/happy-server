@@ -10,3 +10,8 @@ dist
 .logs/
 
 .claude/
+
+# Local deployment files
+docker-compose.yml
+Caddyfile
+caddy-root-ca.crt
